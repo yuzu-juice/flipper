@@ -1,6 +1,6 @@
 import 'package:file_picker/file_picker.dart';
 import 'package:flipper/components/pdf_list_item.dart';
-import 'package:flipper/pages/pdf_viewer_page.dart';
+import 'package:flipper/pdf_viewer/pdf_viewer_page.dart';
 import 'package:flipper/repositories/pdf_repository.dart';
 import 'package:flutter/material.dart';
 import 'package:path/path.dart' as path;
